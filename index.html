@@ -224,6 +224,31 @@ details .ans{padding:0 50px 24px 0;color:var(--mut);font-size:16.3px;animation:f
 .ag h2{font-size:clamp(31px,4.3vw,48px);color:#FCF6EE;font-weight:300;max-width:17ch;line-height:1.1}
 .ag h2 em{font-style:italic;color:var(--gold-l)}
 .ag .lead{color:#B5A294;max-width:50ch;margin:18px 0 0;font-size:17px}
+/* captura de lead */
+.lf{margin-top:42px;background:rgba(252,246,238,.04);border:1px solid rgba(190,154,88,.32);padding:34px 32px 30px;display:grid;grid-template-columns:.8fr 1.2fr;gap:40px;align-items:start}
+.lf .k{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
+.lf h3{font-size:clamp(26px,3vw,32px);color:#FCF6EE;margin:9px 0 10px;font-weight:300;line-height:1.15}
+.lf h3 em{font-style:italic;color:var(--gold-l)}
+.lf .tx{font-size:15.3px;color:#B5A294;line-height:1.56}
+.lf .q{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-l);margin:0 0 12px}
+.lf .ops{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:22px}
+.lf .op{position:relative;cursor:pointer}
+.lf .op input{position:absolute;opacity:0;pointer-events:none}
+.lf .op span{display:inline-block;font-size:14.5px;padding:9px 15px;border:1px solid rgba(217,190,138,.35);border-radius:999px;color:#E6D9CC;transition:.2s var(--ease)}
+.lf .op:hover span{border-color:var(--gold-l)}
+.lf .op input:checked+span{background:var(--gold);border-color:var(--gold);color:#241814}
+.lf .op input:focus-visible+span{outline:2px solid var(--gold-l);outline-offset:2px}
+.lf .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.lf label.f{display:block}
+.lf label.f span{display:block;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-l);margin-bottom:8px}
+.lf input[type=text],.lf input[type=tel]{width:100%;font:inherit;font-size:16px;color:#FCF6EE;background:rgba(0,0,0,.18);border:1px solid rgba(217,190,138,.3);border-radius:2px;padding:12px 14px;outline:none;transition:.2s}
+.lf input[type=text]:focus,.lf input[type=tel]:focus{border-color:var(--gold-l)}
+.lf .ok{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:#9C8A7D;line-height:1.5;margin:16px 0 0;cursor:pointer}
+.lf .ok input{margin-top:3px;accent-color:var(--gold);width:16px;height:16px;flex:none}
+.lf .er{color:#F2A97F;font-size:14px;margin-top:12px}
+.lf .btn{margin-top:20px}
+@media(max-width:860px){.lf{grid-template-columns:1fr;gap:22px;padding:28px 22px}}
+@media(max-width:560px){.lf .two{grid-template-columns:1fr}}
 .unid{display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(190,154,88,.2);border:1px solid rgba(190,154,88,.2);margin-top:42px}
 .un{background:var(--cafe-d);padding:30px 28px}
 .un .k{font-size:10.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--gold)}
@@ -502,7 +527,7 @@ footer li{list-style:none;margin-bottom:7px}
       <p>Compartilho orientações sobre pele e cabelos, bastidores do consultório e o que eu aprendo no caminho. É um bom lugar para me conhecer antes da consulta.</p>
       <a class="btn dk" href="https://instagram.com/jesstelles.dermato" target="_blank" rel="noopener" data-cta="instagram">Seguir @jesstelles.dermato</a>
     </div>
-    <div class="igf rv"><figure class="igph"><img src="img/jessica-consultorio.jpg" alt="Dra. Jéssica Telles no consultório" width="760" height="1092" loading="lazy"><figcaption>@jesstelles.dermato</figcaption></figure></div>
+    <div class="igf rv"><figure class="igph"><img src="img/jessica-instagram.jpg" alt="Dra. Jéssica Telles" width="900" height="1125" loading="lazy"><figcaption>@jesstelles.dermato</figcaption></figure></div>
   </div>
 </section>
 
@@ -533,6 +558,33 @@ footer li{list-style:none;margin-bottom:7px}
       <div class="rule"></div>
       <p class="lead">Agende a sua consulta e conheça as possibilidades de cuidado mais adequadas às suas necessidades.</p>
     </div>
+    <form class="lf rv" id="lead" novalidate>
+      <div>
+        <span class="k">Fale comigo</span>
+        <h3>Me conte o que <em>te interessou</em></h3>
+        <p class="tx">Deixe seu nome e WhatsApp e já te levo para a conversa com a minha equipe, que encontra o melhor horário para a sua consulta.</p>
+      </div>
+      <div>
+        <span class="q">O que te interessou? <small style="text-transform:none;letter-spacing:0;color:#9C8A7D">(pode marcar mais de um)</small></span>
+        <div class="ops">
+          <label class="op"><input type="checkbox" name="int" value="Queda de cabelo"><span>Queda de cabelo</span></label>
+          <label class="op"><input type="checkbox" name="int" value="Couro cabeludo"><span>Couro cabeludo</span></label>
+          <label class="op"><input type="checkbox" name="int" value="Acne e cicatrizes"><span>Acne e cicatrizes</span></label>
+          <label class="op"><input type="checkbox" name="int" value="Manchas"><span>Manchas</span></label>
+          <label class="op"><input type="checkbox" name="int" value="Toxina botulínica"><span>Toxina botulínica</span></label>
+          <label class="op"><input type="checkbox" name="int" value="Preenchimento"><span>Preenchimento</span></label>
+          <label class="op"><input type="checkbox" name="int" value="Rejuvenescimento"><span>Rejuvenescimento</span></label>
+          <label class="op"><input type="checkbox" name="int" value="Outro assunto"><span>Outro assunto</span></label>
+        </div>
+        <div class="two">
+          <label class="f"><span>Seu nome</span><input type="text" name="nome" autocomplete="name" placeholder="Como posso te chamar?"></label>
+          <label class="f"><span>WhatsApp</span><input type="tel" name="tel" inputmode="numeric" autocomplete="tel" placeholder="(21) 99999-9999"></label>
+        </div>
+        <label class="ok"><input type="checkbox" name="lgpd"><span>Autorizo o contato da equipe da Dra. Jéssica pelo WhatsApp sobre o meu atendimento.</span></label>
+        <p class="er" id="lead-er" hidden></p>
+        <button class="btn" type="submit" data-cta="lead-form">Chamar no WhatsApp</button>
+      </div>
+    </form>
     <div class="unid rv">
       <div class="un">
         <span class="k">Consultório</span>
@@ -637,6 +689,40 @@ footer li{list-style:none;margin-bottom:7px}
   /* faq: um aberto por vez */
   var ds=[].slice.call(document.querySelectorAll('#faq details'));
   ds.forEach(function(d){ d.addEventListener('toggle',function(){ if(d.open) ds.forEach(function(o){ if(o!==d) o.open=false; }); }); });
+
+
+  /* captura de lead: e-mail "NOVO LEAD" + WhatsApp */
+  var LEAD_URL='https://script.google.com/macros/s/AKfycbxmVljI57UI3yTqpy0-xmercM26yNKXHe464Qttbo7ZtRO3Sqk4T15eaQ7jO262BgPe/exec';
+  var WA='5521999242988';
+  var lf=document.getElementById('lead');
+  if(lf){
+    var tel=lf.elements.tel;
+    tel.addEventListener('input',function(){
+      var d=tel.value.replace(/\D/g,'').slice(0,11), o=d;
+      if(d.length>2) o='('+d.slice(0,2)+') '+d.slice(2);
+      if(d.length>7) o='('+d.slice(0,2)+') '+d.slice(2,d.length-4)+'-'+d.slice(-4);
+      tel.value=o;
+    });
+    lf.addEventListener('submit',function(e){
+      e.preventDefault();
+      var er=document.getElementById('lead-er'); er.hidden=true;
+      function erro(m){ er.textContent=m; er.hidden=false; }
+      var ints=[].slice.call(lf.querySelectorAll('input[name=int]:checked')).map(function(i){return i.value});
+      var nome=lf.elements.nome.value.trim(), dig=tel.value.replace(/\D/g,'');
+      if(!ints.length) return erro('Marque o que te interessou.');
+      if(nome.length<2) return erro('Escreva o seu nome.');
+      if(dig.length<10) return erro('Confira o seu WhatsApp com DDD.');
+      if(!lf.elements.lgpd.checked) return erro('Marque a autorização de contato para continuar.');
+      var q=new URLSearchParams(location.search), origem=[q.get('utm_source'),q.get('utm_campaign'),q.get('origem')].filter(Boolean).join(' / ')||(document.referrer?('veio de '+document.referrer.split('/')[2]):'acesso direto');
+      try{ fetch(LEAD_URL,{method:'POST',mode:'no-cors',keepalive:true,headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({writeKey:'jessica-pre-2026',tipo:'lead',nome:nome,tel:tel.value,interesses:ints,origem:origem})}); }catch(x){}
+      if(window.dataLayer) window.dataLayer.push({event:'lead_site',interesse:ints.join(', ')});
+      if(window.fbq) fbq('track','Lead');
+      var msg='Oi, Dra. Jéssica! Me chamo '+nome+'. Tenho interesse em: '+ints.join(', ')+'. Queria agendar uma consulta.';
+      var url='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
+      var w=window.open(url,'_blank'); if(!w) location.href=url;
+      lf.querySelector('.btn').textContent='Pronto! Te esperamos no WhatsApp';
+    });
+  }
 
   /* rastreamento de cliques: pronto para GA4 e Meta Pixel */
   document.addEventListener('click',function(e){
